@@ -1,1 +1,40 @@
-
+{
+  "menu": {
+    "1": {"name": "سندوتش فول", "price": 10.0, "ingredient": "foul", "usage": 1},
+    "2": {"name": "سندوتش طعمية سادة", "price": 10.0, "ingredient": "taameya", "usage": 2},
+    "3": {"name": "سندوتش بطاطس", "price": 10.0, "ingredient": "fries", "usage": 1},
+    "4": {"name": "سندوتش الصاروخ", "price": 15.0, "ingredient": "fries", "usage": 2},
+    "5": {"name": "سندوتش فول بزيت الزيتون", "price": 14.0, "ingredient": "foul", "usage": 2},
+    "6": {"name": "سندوتش جبنة بيضا", "price": 12.0, "ingredient": "white_cheese", "usage": 1},
+    "7": {"name": "سندوتش حلاوة طحينية", "price": 12.0, "ingredient": "halawa", "usage": 1},
+    "8": {"name": "سندوتش مربي بالقشطة", "price": 18.0, "ingredient": "jam", "usage": 1},
+    "9": {"name": "سندوتش جبنة قديمة", "price": 18.0, "ingredient": "old_cheese", "usage": 1},
+    "10": {"name": "سندوتش مسقعة", "price": 14.0, "ingredient": "eggplant", "usage": 2},
+    "11": {"name": "سندوتش بيض بالفول", "price": 20.0, "ingredient": "eggs", "usage": 2},
+    "12": {"name": "طبق فول بالزيت الحار", "price": 15.0, "ingredient": "foul", "usage": 3},
+    "13": {"name": "طبق فول بالزبدة الفلاحي", "price": 16.0, "ingredient": "foul", "usage": 3},
+    "14": {"name": "طبق بطاطس مقلية", "price": 15.0, "ingredient": "fries", "usage": 3},
+    "15": {"name": "طبق بيض مسلوق", "price": 18.0, "ingredient": "eggs", "usage": 2},
+    "16": {"name": "طبق بيض اوملت", "price": 22.0, "ingredient": "eggs", "usage": 3},
+    "17": {"name": "طبق فول بالبيض", "price": 22.0, "ingredient": "eggs", "usage": 2}
+  },
+  "addons": {
+    "1": {"name": "طعمية كبيرة", "price": 3.0},
+    "2": {"name": "طعمية وسط", "price": 2.0},
+    "3": {"name": "طعمية صغيرة", "price": 1.0},
+    "4": {"name": "سلطات", "price": 5.0},
+    "5": {"name": "مخلل", "price": 3.0}
+  },
+  "inventory": {
+    "bread": 150,
+    "foul": 120,
+    "taameya": 150,
+    "fries": 100,
+    "eggs": 80,
+    "white_cheese": 60,
+    "halawa": 50,
+    "jam": 50,
+    "old_cheese": 50,
+    "eggplant": 60
+  }
+}

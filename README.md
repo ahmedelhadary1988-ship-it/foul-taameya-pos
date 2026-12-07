@@ -5,5 +5,5 @@ Just a straightforward terminal POS script I put together for a local foul and t
 ## How to run it
 Drop `main.py` and `menu_data.json` into the same folder, open your terminal, and run:
 
-bash
+```bash
 python main.py
